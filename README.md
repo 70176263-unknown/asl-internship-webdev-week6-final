@@ -3,7 +3,7 @@
 
 ### Live Deployment
 * **Live App URL:** `https://asl-internship-webdev-week6-final.vercel.app` (Or your Vercel Link)
-* **GitHub Repository:** `https://github.com/70176263-unknown/asl-internship-webdev-week6-final`
+* **GitHub Repository:** `https://github.com/hamza-riaz-29/asl-internship-webdev-week6-final`
 * **Release Tag:** `v6.0.0`
 
 ---
